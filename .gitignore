@@ -1,0 +1,23 @@
+# ── Restricted patient data — MUST NOT be published ──
+# DDI, DDI2, MRA-MIDAS are under Stanford AIMI data-use agreements that
+# prohibit redistribution. Other datasets excluded for size/licensing too.
+data/
+*.csv
+figures/gradcam_comparison.png
+figures/leakage_pairs.png
+
+# Trained model weights (large; also derived from restricted data)
+*.pth
+
+# Python environment / caches
+venv/
+__pycache__/
+*.pyc
+
+# Pulled Kaggle notebook sources
+notebook_source/
+
+# Working draft + OS junk
+README_draft.md
+.DS_Store
+**/.DS_Store
